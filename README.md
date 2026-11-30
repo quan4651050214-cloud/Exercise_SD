@@ -125,9 +125,6 @@ git clone https://github.com/quan4651050214-cloud/Exercise_SD.git
 3. Click chuột phải vào source folder src/test/java.
 4. Chọn Run As > JUnit Test.
 
-Thực hiện sau khi mã nguồn của cả hai thành viên
-đã được tích hợp đầy đủ vào nhánh main.
-
 ## 7. Kịch bản thực nghiệm
 
 Giỏ hàng gồm:
@@ -211,7 +208,7 @@ Mã nguồn được tổ chức theo các nguyên lý SOLID:
 |---|---|
 | main | Phiên bản tích hợp chính thức |
 | feat/Quan | Mã nguồn và kiểm thử do Quân phụ trách |
-| feat/Quoc | Mã nguồn và kiểm thử do Quốc phụ trách |
+| feature/quoc-decorator-strategy | Mã nguồn và kiểm thử do Quốc phụ trách |
 
 Các thay đổi được quản lý thông qua commit và
 Pull Request để theo dõi quá trình phát triển,
